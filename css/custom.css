@@ -1,0 +1,23 @@
+.card-flip {
+	pointer-events: none;
+}
+
+.card-flip > div > div {
+	min-height: 284px;
+}
+
+.contact-icon-info {
+	min-height: 109px;
+}
+.testimonial {
+	min-height: 272px;
+}
+@media (min-width: 1200px) {
+	.vertical-tabs nav .nav-tabs {
+		width: 30%;
+	}
+	.vertical-tabs .tab-content {
+		width: 70%;
+		min-height: 545px;
+	}
+}

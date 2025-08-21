@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+	<meta name="description" content="" />
+	<meta name="author" content="" />
+	<title>Broadview Publications</title>
+	<link href="fonts/fonts.googleapis.com/css4f9c.css?family=Source+Sans+Pro:400,600,700%7CNunito:400,700,900"
+		rel="stylesheet" />
+	<link href="fonts/flaticon/flaticon.css" rel="stylesheet" type="text/css" />
+	<link href="fonts/fontawesome/fontawesome-all.min.css" rel="stylesheet" type="text/css" />
+	<link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png" />
+	<link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png" />
+	<link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png" />
+	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+	<link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+	<link href="css/style.css" rel="stylesheet" />
+	<link href="css/plugins.css" rel="stylesheet" />
+	<link href="styles/maincolors.css" rel="stylesheet" />
+	<link rel="stylesheet" href="vendor/layerslider/css/layerslider.css" />
+
+	<link rel="stylesheet" id="switcher-css" type="text/css" href="switcher/css/switcher.css" media="all" />
+	<link rel="alternate stylesheet" type="text/css" href="styles/maincolors.css" title="maincolors" media="all" />
+	<link rel="alternate stylesheet" type="text/css" href="styles/kindergarten.css" title="kindergarten" media="all" />
+	<link rel="alternate stylesheet" type="text/css" href="styles/playtime.css" title="playtime" media="all" />
+	<link rel="alternate stylesheet" type="text/css" href="styles/preschool.css" title="preschool" media="all" />
+	<link rel="stylesheet" href="css/custom.css" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+		integrity="sha512-dYf7Lth3Yy3wHxhOQDRzTIf0VlU9XNmWSP3PC3Vpi5U1oPXR2PVFKGcYvGHDD6UwE10xR8wWZEmyEm3an+57Vg=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<style>
+		.book-list {
+			padding: 0;
+			margin: 0;
+		}
+
+		.book-list li {
+			position: relative;
+			display: flex;
+			align-items: center;
+			gap: .75rem;
+			background: #fff;
+			border-radius: .6rem;
+			padding: .75rem 1rem;
+			margin-bottom: .65rem;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, .05);
+			transition: all .25s;
+		}
+
+		.book-list li:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 8px 16px rgba(0, 0, 0, .08);
+		}
+
+		.book-list i {
+			font-size: 1.15rem;
+			flex: 0 0 auto;
+			transition: transform .25s;
+		}
+
+		.book-list li:hover i {
+			transform: scale(1.15) rotate(-5deg);
+		}
+
+		.book-title {
+			flex: 1 1 auto;
+			font-weight: 500;
+			line-height: 1.25;
+		}
+
+		.book-grade {
+			flex: 0 0 auto;
+			font-size: .85rem;
+			font-weight: 600;
+			color: #6c757d;
+			background: #eff3ff;
+			padding: .15rem .55rem;
+			border-radius: .35rem;
+		}
+
+		.animated-slogan {
+			flex: 1;
+			max-width: 300px;
+			height: 40px;
+			background: linear-gradient(to right, #0056A0, #00704a);
+			border-radius: 8px;
+			overflow: hidden;
+			display: flex;
+			align-items: center;
+			padding: 0 10px;
+			white-space: nowrap;
+		}
+
+		.scrolling-text {
+			display: inline-block;
+			padding-left: 100%;
+			white-space: nowrap;
+			font-weight: bold;
+			font-size: 16px;
+			color: white;
+			animation: scroll-left 12s linear infinite;
+		}
+
+		@keyframes scroll-left {
+			0% {
+				transform: translateX(0%);
+			}
+
+			100% {
+				transform: translateX(-100%);
+			}
+		}
+
+		/* Optional: Mobile tweak */
+		@media (max-width: 768px) {
+			.animated-slogan {
+				max-width: 100%;
+				margin-top: 10px;
+			}
+
+			.container.d-flex {
+				flex-direction: column;
+				gap: 10px;
+			}
+
+		}
+		.book-grade{
+			background-color: #4a48fc;
+			color: white;
+		}
+		  /* Book card animation */
+    .book-list .card {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      cursor: pointer;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .book-list .card img {
+      transition: transform 0.5s ease;
+    }
+
+    .book-list .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+    }
+
+    .book-list .card:hover img {
+      transform: scale(1.1);
+    }
+
+    .book-title {
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    .book-list .card:hover .book-title {
+      color: #007bff;
+    }
+
+    /* Button animation */
+    #submit_order_btn {
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    #submit_order_btn:hover {
+      transform: scale(1.05);
+      background: #0056b3;
+    }
+	</style>
+</head>
+
+<body id="top">
+
+	<div id="preloader">
+		<div class="container h-100">
+			<div class="row h-100 justify-content-center align-items-center">
+				<div class="preloader-logo">
+					<div class="spinner">
+						<div class="dot1"></div>
+						<div class="dot2"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<nav id="main-nav" class="navbar-expand-xl fixed-top">
+		<div class="row">
+
+			<!-- End Top bar -->
+			<!-- Navbar Starts -->
+			<div class="navbar container-fluid">
+				<div class="container d-flex justify-content-between align-items-center flex-wrap">
+					<!-- logo -->
+					<a class="nav-brand" href="index.html">
+						<img src="img/logo.jpeg" alt="Broadview Logo" class="img-fluid" style="max-height: 90px;" />
+					</a>
+
+					<!-- Slogan -->
+				   <div class="animated-slogan my-2 mx-2">
+            <div class="scrolling-text">Welcome to Broadview Publications - Where Knowledge Meets Innovation</div>
+          </div>
+
+					<!-- Navbar toggler and links -->
+					<div class="d-flex align-items-center">
+						<button class="navbar-toggler" type="button" data-toggle="collapse"
+							data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
+							aria-label="Toggle navigation">
+							<span class="navbar-toggle-icon">
+								<i class="fas fa-bars"></i>
+							</span>
+						</button>
+						<div class="collapse navbar-collapse" id="navbarResponsive">
+							<ul class="navbar-nav ml-auto">
+								<li class="nav-item home-menu"><a class="nav-link active" href="index.html">Home</a>
+								</li>
+								<li class="nav-item home-menu"><a class="nav-link" href="index.html#about-home">About
+										Us</a></li>
+								<!-- <li class="nav-item home-menu"><a class="nav-link" href="#">Catalogue</a></li> -->
+								<li class="nav-item home-menu"><a class="nav-link" href="books.html">Books</a></li>
+								<li class="nav-item home-menu"><a class="nav-link" href="#">Websupport</a></li>
+								<li class="nav-item home-menu"><a class="nav-link" href="career.html">Career</a></li>
+								<li class="nav-item home-menu"><a class="nav-link"
+										href="index.html#contact-home">Contact Us</a></li>
+								
+								<li class="nav-item home-menu"><a class="nav-link" href="https://webmail.dreamhost.com/"
+										target="_blank">Login</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
+				<!-- /container -->
+			</div>
+			<!-- /navbar -->
+		</div>
+		<!--/row -->
+	</nav>
+<div id="page-wrapper">
+  <div class="page container">
+    <div class="row">
+      <div class="col-lg-6 text-center offset-lg-3 mb-5">
+        <h2>Our Various Books</h2>
+        <p>
+          Our ever-expanding offerings following the latest curriculum,
+          covering <strong>NEP 2020 & NCF 2023</strong>, comprise of the
+          following books.
+        </p>
+      </div>
+    </div>
+
+    <!-- Book List -->
+    <div class="row book-list">
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/book/book1.jpg" class="card-img-top" alt="English Alphabet Book">
+          <div class="card-body text-center">
+            <h5 class="book-title">English Alphabet</h5>
+            <p class="book-grade">Class 1-8</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/book/book2.jpg" class="card-img-top" alt="English Grammar Book">
+          <div class="card-body text-center">
+            <h5 class="book-title">English Grammar Book</h5>
+            <p class="book-grade">Class 1-8</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more books like this -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow-sm h-100">
+          <img src="img/book/book3.jpg" class="card-img-top" alt="Mathematics Book">
+          <div class="card-body text-center">
+            <h5 class="book-title">Mathematics Book</h5>
+            <p class="book-grade">Class 1-8</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Books Section -->
+    <div class="row" style="padding-top: 120px">
+      <div class="contact-info col-lg-12">
+        <h3 class="mb-2">Order Books</h3>
+        <p class="h7">get in touch with us today</p>
+        <p>
+          If you wish to purchase any of our books, please fill and submit
+          the form.
+        </p>
+        <h4 class="mt-5">Send us your requirements</h4>
+        <div id="contact_form">
+          <div class="form-group">
+            <div class="row">
+              <div class="col-md-6">
+                <label>Name<span class="required">*</span></label>
+                <input type="text" name="name" class="form-control input-field" required />
+              </div>
+              <div class="col-md-6">
+                <label>Email Address <span class="required">*</span></label>
+                <input type="email" name="email" class="form-control input-field" required />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6">
+                <label>Age<span class="required">*</span></label>
+                <input type="number" name="age" class="form-control input-field" required />
+              </div>
+              <div class="col-md-6">
+                <label>Contact Number <span class="required">*</span></label>
+                <input type="number" name="phone_number" class="form-control input-field" required />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6">
+                <label>School<span class="required">*</span></label>
+                <input type="text" name="school" class="form-control input-field" required />
+              </div>
+              <div class="col-md-6">
+                <label>City, State <span class="required">*</span></label>
+                <input type="text" name="city_state" class="form-control input-field" required />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-12">
+                <label>Address for (delivery) <span class="required">*</span></label>
+                <input type="text" name="address" class="form-control input-field" />
+              </div>
+              <div class="col-md-12">
+                <label>Requirements <span class="required">*</span></label>
+                <textarea name="requirements" id="message" class="textarea-field form-control"
+                  rows="3" required></textarea>
+              </div>
+            </div>
+            <button type="submit" id="submit_order_btn" value="Submit" class="btn btn-primary mt-3">
+              Submit
+            </button>
+          </div>
+          <div id="order_results"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+	<div id="footer" class="footer-1 1-footer">
+		<svg version="1.1" id="footer-divider" class="secondary" xmlns="http://www.w3.org/2000/svg"
+			xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 1440 126" xml:space="preserve"
+			preserveAspectRatio="none slice">
+			<path class="st0" d="M685.6,38.8C418.7-11.1,170.2,9.9,0,30v96h1440V30C1252.7,52.2,1010,99.4,685.6,38.8z" />
+		</svg>
+		<!-- ==== footer ==== -->
+		<footer class="bg-secondary text-light">
+			<div class="container">
+				<!-- row -->
+				<div class="row">
+					<div class="col-lg-4 text-center">
+						<!-- logo -->
+						<div class="logo-footer text-center">
+							<!-- Inline SVG starts -->
+							<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="...">
+								<image href="img/logo.jpeg" width="300" height="300" alt="Broadview Logo" />
+							</svg>
+							<!-- Inline SVG ends -->
+						</div>
+						<!-- <h5 class="mt-3">Subscribe to our newsletter</h5> -->
+						<!-- <div id="mc_embed_signup">
+								<form
+									action="http://listname.list-manage.com/subscribe/post?u=04e646927a196552aaee78a7b&amp;id=0dae358e08"
+									method="post"
+									id="mc-embedded-subscribe-form"
+									name="mc-embedded-subscribe-form"
+									class="validate"
+									target="_blank"
+									novalidate>
+									<div id="mc_embed_signup_scroll">
+										<div class="mc-field-group">
+											<div class="input-group">
+												<input
+													class="form-control input-lg required email"
+													type="email"
+													value=""
+													name="EMAIL"
+													placeholder="Your email here"
+													id="mce-EMAIL" />
+												<span class="input-group-btn">
+													<button
+														class="btn btn-tertiary"
+														type="submit"
+														value="Subscribe"
+														name="subscribe"
+														id="mc-embedded-subscribe">
+														Subscribe
+													</button>
+												</span>
+											</div>
+											<div id="mce-responses" class="mailchimp">
+												<div
+													class="alert alert-danger response"
+													id="mce-error-response"></div>
+												<div
+													class="alert alert-success response"
+													id="mce-success-response"></div>
+											</div>
+										</div>
+									</div>
+								</form>
+							</div> -->
+						<!-- /mc_embed_signup -->
+					</div>
+					<!--/ col-lg -->
+					<div class="col-lg-4 text-center res-margin">
+						<h5>Contact Us</h5>
+						<ul class="list-unstyled mt-3">
+							<li class="mb-1">
+								<i class="fas fa-phone margin-icon"></i>: 0124-4461970
+							</li>
+							<li class="mb-1">
+								<i class="fas fa-envelope margin-icon"></i><a
+									href="mailto: info@broadviewpublications.com"></a>
+								 @broadviewpublications.com
+								</a>
+							</li>
+							<li>
+								<i class="fas fa-map-marker margin-icon"></i>Corporate Office: Plot No. 21, New Railway
+								Road, Sector 6,
+								Dayanand Colony, Gurugram - 122001, Haryana
+							</li>
+						</ul>
+						<!--/ul -->
+						<!-- Start Social Links -->
+						<ul class="social-list text-center list-inline mt-2">
+							<li class="list-inline-item">
+								<a title="Facebook" href="#"><i class="fab fa-facebook-f"></i></a>
+							</li>
+							<li class="list-inline-item">
+								<a title="Twitter" href="#"><i class="fab fa-twitter"></i></a>
+							</li>
+							<li class="list-inline-item">
+								<a title="Instagram" href="#"><i class="fab fa-instagram"></i></a>
+							</li>
+						</ul>
+						<!-- /End Social Links -->
+					</div>
+					<!--/ col-lg -->
+					<div class="col-lg-4 text-center">
+						<h5>Working Hours</h5>
+						<ul class="list-unstyled mt-3">
+							<li class="mb-1">Monday to Saturday</li>
+							<li class="mb-1">Open from 9am - 6pm</li>
+							<li class="mb-1">Holidays - Closed</li>
+							<li>Weekends - Closed</li>
+						</ul>
+						<!--/ul -->
+					</div>
+					<!--/ col-lg -->
+				</div>
+				<!--/ row-->
+				<hr />
+				<div class="row">
+					<div class="credits col-sm-12">
+						<p>&copy; 2025 Broadview Publications. All rights reserved.</p>
+					</div>
+				</div>
+				<!--/row-->
+			</div>
+			<!--/ container -->
+			<!-- Go To Top Link -->
+
+			<!--/page-scroll-->
+		</footer>
+		<!--/ footer-->
+
+
+		<!-- books section if want -->
+		<!-- <div class="row text-center mt-5">
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="book-item p-3 border rounded shadow-sm">
+						<img src="img/book/coverbook.jpg" alt="Book Cover 1" />
+						<h5>Wings of English</h5>
+					</div>
+				</div>
+
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="book-item p-3 border rounded shadow-sm">
+						<img src="img/book/coverbook5.jpg" alt="Book Cover 2" />
+						<h5>Wings of Words</h5>
+					</div>
+				</div>
+
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="book-item p-3 border rounded shadow-sm">
+						<img src="img/book/coverbook.jpg" alt="Book Cover 3" />
+						<h5>Wings of English</h5>
+					</div>
+				</div>
+
+				<div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+					<div class="book-item p-3 border rounded shadow-sm">
+						<img src="img/book/coverbook5.jpg" alt="Book Cover 4" />
+						<h5>Wings of Words</h5>
+					</div>
+				</div>
+			</div> -->
+	</div>
+
+	<script src="vendor/jquery/jquery.min.js"></script>
+	<script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+	<script src="js/custom.js"></script>
+	<script src="js/plugins.js"></script>
+	<script src="js/prefixfree.min.js"></script>
+	<script src="switcher/js/bootstrap-select.js"></script>
+	<script src="switcher/js/dmss.js"></script>
+	<script src="switcher/js/extrastyles.js"></script>
+	<script src="js/cdnjs.cloudflare.com/ajax/libs/js-cookie/2.1.4/js.cookie.min.js"></script>
+
+	<script src="js/counter.js"></script>
+	<script src="js/map.js"></script>
+	<script src="vendor/layerslider/js/greensock.js"></script>
+	<script src="vendor/layerslider/js/layerslider.transitions.js"></script>
+	<script src="vendor/layerslider/js/layerslider.kreaturamedia.jquery.js"></script>
+	<script src="vendor/layerslider/js/layerslider.load.js"></script>
+	<script src="js/order.js"></script>
+</body>
+
+</html>
